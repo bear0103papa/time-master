@@ -1,0 +1,20 @@
+# time-master — sources for `tm fetch`
+# Each source must have a `name` (used as section heading) and a `url` (RSS/Atom feed).
+# Edit freely — anything you don't want, just delete.
+#
+# Tip: For Twitter, use Nitter mirror feeds: https://nitter.net/<user>/rss
+# Tip: For YouTube channels: https://www.youtube.com/feeds/videos.xml?channel_id=<id>
+
+sources:
+  - name: stratechery
+    url: https://stratechery.com/feed/
+  - name: hacker-news-front-page
+    url: https://hnrss.org/frontpage
+  - name: a16z
+    url: https://a16z.com/feed/
+  - name: openai-blog
+    url: https://openai.com/blog/rss.xml
+  # - name: dwarkesh-podcast
+  #   url: https://feeds.transistor.fm/dwarkesh-podcast
+  # - name: nitter-dwarkesh
+  #   url: https://nitter.net/dwarkesh_sp/rss

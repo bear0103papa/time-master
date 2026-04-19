@@ -1,0 +1,25 @@
+node_modules/
+dist/
+build/
+# environment — API keys / secrets (commit templates like .env.example only)
+.env
+.env.*
+!.env.example
+!.env.sample
+.envrc
+.DS_Store
+*.log
+
+# user data — never commit personal logs / reports
+data/log/
+data/inbox/
+data/reports/
+data/okr/
+data/top5/
+data/notifications/
+data/activity_log.jsonl
+data/activity_log.*.jsonl
+data/config.json
+
+# keep folder structure markers
+!data/.gitkeep

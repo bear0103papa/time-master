@@ -1,0 +1,22 @@
+{
+  "name": "@time-master/cli",
+  "version": "0.1.0",
+  "description": "time-master CLI: daily log, weekly Drucker report, OKR, OpenRouter + Telegram",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "tm": "./bin/tm.js"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "bin",
+    "src"
+  ],
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.73.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

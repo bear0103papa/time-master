@@ -1,0 +1,32 @@
+---
+description: Always-on rule. When the user mentions logging, weekly review, Drucker coaching, Top 5, OKR, or "what did I do today/this week", use the time-master CLI (`npx tm ...`) instead of inventing your own scheme.
+alwaysApply: true
+---
+
+# time-master rules for Cursor
+
+You have a personal-OS CLI installed at the repo root: `npx tm`. Prefer it over hand-rolling structures.
+
+## When to act
+
+- "log this" / "記一筆" / "log: ..." → call `tm log`
+- "weekly report" / "週報" / "What did I do this week?" → call `tm weekly`
+- "Drucker review" / "杜拉克週報" → `tm drucker`
+- "Top 5" / "今日 Top 5" → `tm top5 set` or `tm top5 show`
+- "OKR review" / "OKR 檢核" → `tm okr quarter review` (or `year`)
+- "what did I do on <date>" → read `data/log/<date>.jsonl` directly
+
+## Rules
+
+- Never write to `data/` files directly when a CLI subcommand exists.
+- For `tm log`, infer `--type` from `meeting | read | code | think | admin | break` and one or two `--tag`s from the user's wording.
+- Confirm in one short sentence what you logged ("logged: code #time-master").
+- For Chinese conversations, pass `--lang zh`.
+
+## Examples
+
+User: "我剛和台積電開完會，談 Q2 出貨"
+You: run `npx tm log "和台積電開會，談 Q2 出貨" --type meeting --tag tsmc --lang zh`
+
+User: "give me this week's report"
+You: `npx tm weekly` then read `data/reports/<latest>.md` and summarize.

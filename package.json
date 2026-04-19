@@ -1,0 +1,20 @@
+{
+  "name": "time-master",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source personal operating system: daily log, weekly Drucker report, quarterly + annual OKR. CLI + web dashboard. Powered by OpenRouter; pushes Top 5 via Telegram. Skills for Cursor / Claude Code / Antigravity.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "tm": "node packages/cli/bin/tm.js",
+    "dev:web": "npm run dev --workspace @time-master/web",
+    "smoke": "npm run tm -- doctor && npm run tm -- init --tool none && npm run tm -- log \"smoke entry\" --type code --tag smoke && npm run tm -- weekly"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
